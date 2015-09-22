@@ -1,0 +1,1 @@
+Since Cygwin doesn't support to transfer socket via sendmsg()/recvmsg(), multi-processes isn't supported in it.
