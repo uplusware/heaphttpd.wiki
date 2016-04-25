@@ -4,7 +4,7 @@ $ tar xzf mongo-c-driver-1.3.5.tar.gz
 
 $ cd mongo-c-driver-1.3.5
 
-$ ./configure --with-bson=bundled
+$ ./configure -with-libbson=bundled
 
 $ make
 
