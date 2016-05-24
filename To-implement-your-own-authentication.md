@@ -1,5 +1,6 @@
 Implement your own authentication in src/niuauth.cpp
 For example:
+
     bool niuhttpd_usrdef_get_password(const char* username, string& password)
     {
         if(strcasecmp(username, "admin") == 0)
