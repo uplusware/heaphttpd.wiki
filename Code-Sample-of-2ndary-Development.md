@@ -2,3 +2,4 @@
 * cd api and `make clean` and `sudo make install MONDODB=1` (It's MongoDB sample)
 * cd cgi and `make clean` and `sudo make install` (it's for CGI code sample)
 * cd ws and `make clean` and `sudo make install` (it's for WebSocket code sample)
+* cd webpy and `make install` and `sudo make install` (it's for web.py, need to install Spawn-fcgi)
