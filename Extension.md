@@ -1,0 +1,1 @@
+Use extension, you can design your application, for example, HTTP Reverse Proxy, self-defined script or workload balance component.
