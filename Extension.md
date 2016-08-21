@@ -3,8 +3,6 @@ Use extension, you can design your application, for example:
 * Self-defined script
 * Workload balance component
 
-***
-
 `void* ext_request(CHttp* m_session, const char * action);`
 
 This function will be called after http request has been recieved.
@@ -15,6 +13,6 @@ This function will be called before http response will be sent.
 
 `void* ext_finish(CHttp* m_session, const char * action, Htdoc* doc);`
 
-This function will be called after the whole http trip is finished. Eg.: Some clean work can be done in it.
+This function will be called after the whole http trip is finished. Some clean work can be done in it.
 
 _m_session->SetExtentionData(...) and m_session->GetExtentionData() can be used to store the self-defined user data in extension._
