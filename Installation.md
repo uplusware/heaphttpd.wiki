@@ -3,7 +3,7 @@
 * `sudo apt-get install openssl`
 * Run `release.sh` to generate the installation files package
 * run `sudo intsall.sh` in installation package
-* configure /etc/niuhttpd/niuhttpd.conf
+* configure _/etc/niuhttpd/niuhttpd.conf_
 * `sudo /etc/init.d/niuhttpd start`
 
 # install demo
