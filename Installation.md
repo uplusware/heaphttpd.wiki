@@ -4,7 +4,7 @@
 * Run `release.sh` to generate the installation files package
 * run `sudo intsall.sh` in installation package
 * configure /etc/niuhttpd/niuhttpd.conf
-* `/etc/init.d/niuhttpd start`
+* `sudo /etc/init.d/niuhttpd start`
 
 # install demo
 * cd api and `make clean` and `sudo make install` (it's for API code sample)
