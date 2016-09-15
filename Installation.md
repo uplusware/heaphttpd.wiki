@@ -1,5 +1,5 @@
 # install niuhttpd
-* `sudo apt-get install libssl-dev`
+* `sudo apt-get install libssl-dev` HTTP2 depends on TLSv.12. Please download openssl.1.1 from http://openssl.org
 * `sudo apt-get install openssl`
 * Run `release.sh` to generate the installation files package
 * run `sudo intsall.sh` in installation package
