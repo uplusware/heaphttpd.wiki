@@ -1,6 +1,6 @@
 http2 depends on TLSv1.2, and need to install openssl 1.1.0(https://www.openssl.org/)
 
-### download the openssl source code
+### download the openssl source code and unpack it
 `./config`
 
 `make`
@@ -11,5 +11,5 @@ http2 depends on TLSv1.2, and need to install openssl 1.1.0(https://www.openssl.
 
 `sudo make install`
 
-### enter niuhttpd source code
+### enter niuhttpd source code directory
 `make TLSV1_2=1`
