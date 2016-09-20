@@ -1,4 +1,4 @@
-http2 depends on TLSv1.2, and need to install openssl 1.1.0(https://www.openssl.org/)
+http2 depends on TLSv1.2, and need to install openssl 1.1. Please refer https://www.openssl.org
 
 ### download the openssl source code and unpack it
 `./config`
