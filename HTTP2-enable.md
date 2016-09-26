@@ -11,3 +11,7 @@ Please refer https://www.openssl.org
 `make test`
 
 `sudo make install`
+
+config `/var/niuhttpd/niuhttpd.conf`
+
+set `HTTP2Enable = yes`
