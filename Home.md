@@ -5,3 +5,4 @@
 * [To implement your own authentication] (https://github.com/uplusware/niuhttpd/wiki/To-implement-your-own-authentication)
 * [Extension] (https://github.com/uplusware/niuhttpd/wiki/Extension)
 * [HTTP2 Enable] (https://github.com/uplusware/niuhttpd/wiki/HTTP2-enable)
+* [Enable memcached] (https://github.com/uplusware/niuhttpd/wiki/Enable-memcached)
