@@ -18,4 +18,4 @@ Please refer https://www.openssl.org
 
 `sudo vim /var/niuhttpd/niuhttpd.conf`
 
-set `HTTP2Enable = yes`
+set "**HTTP2Enable = yes**"
