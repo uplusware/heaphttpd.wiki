@@ -8,3 +8,4 @@
 * [Extension] (https://github.com/uplusware/niuhttpd/wiki/Extension)
 * [HTTP2 Enable] (https://github.com/uplusware/niuhttpd/wiki/HTTP2-enable)
 * [Enable memcached] (https://github.com/uplusware/niuhttpd/wiki/Enable-memcached)
+* [Deploy distributed niuhttpd] (https://github.com/uplusware/niuhttpd/wiki/Deploy-distributed-niuhttpd)
