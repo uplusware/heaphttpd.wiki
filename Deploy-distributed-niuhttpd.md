@@ -1,1 +1,1 @@
-![Deploy distributed niuhttpd](https://raw.githubusercontent.com/uplusware/niuhttpd/master/niuhttpd_distributed.png)
+![Deploy distributed niuhttpd](https://raw.githubusercontent.com/uplusware/niuhttpd/master/niuhttpd_distributed.png)[Big Image](https://raw.githubusercontent.com/uplusware/niuhttpd/master/niuhttpd_distributed.png)
