@@ -9,3 +9,4 @@
 * [HTTP2 Enable] (https://github.com/uplusware/niuhttpd/wiki/HTTP2-enable)
 * [Enable memcached] (https://github.com/uplusware/niuhttpd/wiki/Enable-memcached)
 * [Deploy distributed niuhttpd] (https://github.com/uplusware/niuhttpd/wiki/Deploy-distributed-niuhttpd)
+* ["Access-denie" in php] (https://github.com/uplusware/niuhttpd/wiki/%22Access-denied%22-in-php)
