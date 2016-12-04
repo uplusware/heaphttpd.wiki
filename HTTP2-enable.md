@@ -10,8 +10,6 @@ Please refer https://www.openssl.org
 
 `make`
 
-`make install`
-
 `make test`
 
 `sudo make install`
