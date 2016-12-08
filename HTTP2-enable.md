@@ -20,7 +20,14 @@ Please refer https://www.openssl.org
 
 `cd ..`
 
-`release 0.3 beta ubuntu openssl_v_1_1=1`
+`cd src\`
+
+`make clean`
+
+`make openssl_v_1_1=1`
+
+
+`release 0.3 beta ubuntu`
 
 `sudo vim /var/niuhttpd/niuhttpd.conf`
 
