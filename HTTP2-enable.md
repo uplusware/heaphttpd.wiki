@@ -20,7 +20,7 @@ cd `niuhttpd`
 
 `cd ..`
 
-`release 0.3 rel-alias ubuntu openssl_v_1_1=1`
+`release 0.3 beta ubuntu openssl_v_1_1=1`
 
 `sudo vim /var/niuhttpd/niuhttpd.conf`
 
