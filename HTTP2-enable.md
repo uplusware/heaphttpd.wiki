@@ -20,15 +20,22 @@ Please refer https://www.openssl.org
 
 `cd ..`
 
-`cd src\`
+`cd src/`
 
 `make clean`
 
-`make openssl_v_1_1=1`
+`make`
 
+`cd ..`
 
-`release 0.3 beta ubuntu`
+`chmod a+x ./release.sh`
+
+`./release.sh 0.3 beta ubuntu`
+
+`sudo ./ubuntu-niuhttpd-bin-beta-x86_64-linux/install.sh`
 
 `sudo vim /var/niuhttpd/niuhttpd.conf`
 
 set "**HTTP2Enable = yes**"
+
+`sudo /etc/init.d/niuhttpd restart`
