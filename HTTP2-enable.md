@@ -1,8 +1,8 @@
 http2 depends on TLSv1.2, and need to install openssl 1.1.
 Please refer https://www.openssl.org
 
-### Download the openssl source code and unpack it
-cd `niuhttpd`
+### Download the openssl source code and unpack it to niuhttpd code tree
+`cd niuhttpd`
 
 `wget https://www.openssl.org/source/openssl-1.1.0c.tar.gz`
 
