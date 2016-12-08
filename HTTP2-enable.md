@@ -18,13 +18,10 @@ cd `niuhttpd`
 
 `sudo make install`
 
-`sudo vim /var/niuhttpd/niuhttpd.conf`
-
 `cd ..`
 
-`cd src`
+`release 0.3 rel-alias ubuntu openssl_v_1_1=1`
 
-`make openssl_v_1_1=1`
-
+`sudo vim /var/niuhttpd/niuhttpd.conf`
 
 set "**HTTP2Enable = yes**"
