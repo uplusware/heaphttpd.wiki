@@ -20,11 +20,13 @@ Please refer https://www.openssl.org
 
 `cd ..`
 
+`ln -s openssl-1.1.0c openssl-1.1.x`
+
 `cd src/`
 
 `make clean`
 
-`make`
+`make openssl_v_1_1=1`
 
 `cd ..`
 
