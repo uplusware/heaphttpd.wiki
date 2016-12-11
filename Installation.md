@@ -2,16 +2,15 @@
  * Enter the directory the source code of niuhttpd
  * Downlload and build OpenSSL
     * Download openssl from http://openssl.org into the niuhttpd source code tree.
-        * eg.: `wget https://www.openssl.org/source/openssl-1.0.2j.tar.gz` or `wget https://www.openssl.org/source/openssl-1.1.0c.tar.gz`
-    * Rename or `ln -s` it to openssl-1.0.x or openssl-1.1.x up to its version.
-    * `cd openssl-1.0.x` or `cd openssl-1.1.x`
+        * eg.: `wget https://www.openssl.org/source/openssl-1.1.0c.tar.gz`
+    * Extract it and rename or `ln -s` it as openssl.
+    * `cd openssl`
     * `./config`
     * `make`
     * `make test`
  * Build niuhttpd
     * `cd src/`
-      * OpenSSL 1.0.x: `make`
-      * OpenSSL 1.1.x: `make openssl_v_1_1=1`
+    * `make`
 * Run `release.sh` to generate the installation files package
 * run `sudo intsall.sh` in installation package
 * configure _/etc/niuhttpd/niuhttpd.conf_
