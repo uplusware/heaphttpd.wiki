@@ -1,7 +1,16 @@
 # install niuhttpd
-HTTP2 depends on TLSv.12. Please download openssl.1.1 from http://openssl.org
-* Download openssl from http://openssl.org into the niuhttpd source code tree, and rename or ln it to openssl-1.0.x or openssl-1.1.x up to the download version.
-* build the openssl and niuhttpd source code
+ * Enter the directory the source code of niuhttpd
+ * Downlload and build OpenSSL
+    * Download openssl from http://openssl.org into the niuhttpd source code tree.
+        * eg.: `wget https://www.openssl.org/source/openssl-1.0.2j.tar.gz` or `wget https://www.openssl.org/source/openssl-1.1.0c.tar.gz`
+    * Rename or `ln -s` it to openssl-1.0.x or openssl-1.1.x up to its version.
+    * `cd openssl-1.0.x` or `cd openssl-1.1.x`
+    * `./config`
+    * `make`
+    * `make test`
+ * Build niuhttpd
+    * `cd src/`
+    * `make` or `make openssl_v_1_1=1`
 * Run `release.sh` to generate the installation files package
 * run `sudo intsall.sh` in installation package
 * configure _/etc/niuhttpd/niuhttpd.conf_
