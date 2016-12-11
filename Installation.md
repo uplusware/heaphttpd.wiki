@@ -10,7 +10,8 @@
     * `make test`
  * Build niuhttpd
     * `cd src/`
-    * `make` or `make openssl_v_1_1=1`
+      * OpenSSL 1.0.x: `make`
+      * OpenSSL 1.1.x: `make openssl_v_1_1=1`
 * Run `release.sh` to generate the installation files package
 * run `sudo intsall.sh` in installation package
 * configure _/etc/niuhttpd/niuhttpd.conf_
