@@ -3,7 +3,7 @@
  * Downlload and build OpenSSL
     * Download openssl from http://openssl.org into the niuhttpd source code tree.
         * eg.: `wget https://www.openssl.org/source/openssl-1.1.0c.tar.gz`
-    * Extract it and rename or `ln -s` it as openssl.
+    * Extract it and rename or `ln -s` it to openssl.
     * `cd openssl`
     * `./config`
     * `make`
