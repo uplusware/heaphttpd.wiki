@@ -1,5 +1,5 @@
 * Enter directory _make-ca_, `cd make-ca`
-* Edit mkcrt.sh to yours
+* Edit _mkcrt.sh_ to yours
 
     `_PASSWORD_=123456`
 
