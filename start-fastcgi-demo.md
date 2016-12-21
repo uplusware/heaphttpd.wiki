@@ -1,0 +1,1 @@
+`sudo python /var/niuhttpd/fcgi/main.py`
