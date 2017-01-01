@@ -2,7 +2,7 @@
 * [Code Sample of 2ndary Development](https://github.com/uplusware/niuhttpd/wiki/Code-Sample-of-2ndary-Development)
 * [Deploy mongodb development environment] (https://github.com/uplusware/niuhttpd/wiki/Deploy-mongodb-development-environment)
 * [How to deploy MongoDB client development environment] (https://github.com/uplusware/niuhttpd/wiki/How-to-deploy-MongoDB-client-development-environment)
-* [start stop Spawn-fcgi with webpy in niuhttpd] (https://github.com/uplusware/niuhttpd/wiki/start-stop-Spawn-fcgi-with-webpy-in-niuhttpd)
+* [Start and Stop Spawn-fcgi with webpy in niuhttpd] (https://github.com/uplusware/niuhttpd/wiki/Start-and-Stop-spawn-fcgi-with-webpy-in-niuhttpd)
 * [SCGI Demo] (https://github.com/uplusware/niuhttpd/wiki/SCGI-Demo)
 * [Fast-CGI Demo] (https://github.com/uplusware/niuhttpd/wiki/Fast-CGI-Demo)
 * [To implement your own authentication] (https://github.com/uplusware/niuhttpd/wiki/To-implement-your-own-authentication)
