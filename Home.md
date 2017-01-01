@@ -4,7 +4,7 @@
 * [How to deploy MongoDB client development environment] (https://github.com/uplusware/niuhttpd/wiki/How-to-deploy-MongoDB-client-development-environment)
 * [start stop Spawn-fcgi with webpy in niuhttpd] (https://github.com/uplusware/niuhttpd/wiki/start-stop-Spawn-fcgi-with-webpy-in-niuhttpd)
 * [SCGI Demo] (https://github.com/uplusware/niuhttpd/wiki/SCGI-Demo)
-* [FastCGI Demo] (https://github.com/uplusware/niuhttpd/wiki/start-fastcgi-demo)
+* [Fast-CGI Demo] (https://github.com/uplusware/niuhttpd/wiki/start-fastcgi-demo)
 * [To implement your own authentication] (https://github.com/uplusware/niuhttpd/wiki/To-implement-your-own-authentication)
 * [Generate CA for niuhttpd] (https://github.com/uplusware/niuhttpd/wiki/Generate-CA-for-niuhttpd)
 * [Extension] (https://github.com/uplusware/niuhttpd/wiki/Extension)
