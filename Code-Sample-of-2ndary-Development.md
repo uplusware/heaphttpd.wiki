@@ -4,5 +4,6 @@
 * cd api and `make clean` and `sudo make install MONDODB=1` (It's MongoDB sample)
 * cd cgi and `make clean` and `sudo make install` (it's for CGI code sample)
 * cd ws and `make clean` and `sudo make install` (it's for WebSocket code sample)
-* cd webpy and `sudo make install` (it's for web.py, need to install Spawn-fcgi)
- * [start stop Spawn-fcgi with webpy](https://github.com/uplusware/niuhttpd/wiki/start-stop-Spawn-fcgi-with-webpy-in-niuhttpd)
+* cd scgi and `sudo make install`
+* cd fcgi and `sudo make install`
+* cd webpy and `sudo make install`
