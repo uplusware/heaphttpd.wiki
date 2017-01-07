@@ -1,1 +1,3 @@
+Compile the niuhttpd with memcached
+
 ![Deploy distributed niuhttpd](https://raw.githubusercontent.com/uplusware/niuhttpd/master/niuhttpd_distributed.png)[Big Picture](https://raw.githubusercontent.com/uplusware/niuhttpd/master/niuhttpd_distributed.png)
