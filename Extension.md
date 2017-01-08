@@ -1,7 +1,9 @@
+# Brief
 Use extension, you can design your application, for example:
 * HTTP Reverse Proxy
 * Self-defined script
 
+# Implementation
 ## ext_request
 `void* ext_request(CHttp* m_session, const char * action);`
 
