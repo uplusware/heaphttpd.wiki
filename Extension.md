@@ -19,4 +19,4 @@ This function will be called before http response will be sent.
 
 This function will be called after the whole http trip is finished. Some clean work can be done in it.
 
-_m_session->SetExtentionData(...) and m_session->GetExtentionData() can be used to store the self-defined user data in extension._
+`m_session->SetExtentionData(...)` and `m_session->GetExtentionData()` can be used to store the self-defined user data in extension.
