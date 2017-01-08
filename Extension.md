@@ -17,6 +17,8 @@ This function will be called before http response will be sent.
 ## ext_finish
 `void* ext_finish(CHttp* m_session, const char * action, Htdoc* doc);`
 
-This function will be called after the whole http trip is finished. Some clean work can be done in it.
+This function will be called after the whole http trip is finished.
+
+Some resource(heap memory, file descriptor ...) clean work can be done in it.
 
 `m_session->SetExtentionData(...)` and `m_session->GetExtentionData()` can be used to store the self-defined user data in extension.
