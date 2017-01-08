@@ -1,6 +1,5 @@
 * [Installation](https://github.com/uplusware/niuhttpd/wiki/Installation)
 * [Code Sample of 2ndary Development](https://github.com/uplusware/niuhttpd/wiki/Code-Sample-of-2ndary-Development)
-* [Deploy mongodb development environment] (https://github.com/uplusware/niuhttpd/wiki/Deploy-mongodb-development-environment)
 * [How to deploy MongoDB client development environment] (https://github.com/uplusware/niuhttpd/wiki/How-to-deploy-MongoDB-client-development-environment)
 * [Start and Stop Spawn-fcgi with webpy in niuhttpd] (https://github.com/uplusware/niuhttpd/wiki/Start-and-Stop-spawn-fcgi-with-webpy-in-niuhttpd)
 * [SCGI Demo] (https://github.com/uplusware/niuhttpd/wiki/SCGI-Demo)
