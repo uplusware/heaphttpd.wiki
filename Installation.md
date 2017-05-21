@@ -18,6 +18,7 @@
 
 # install demo
 * cd api and `make clean` and `sudo make install` (it's for API code sample)
+* cd api and `make clean` and `sudo make install UPLOADSAMPLE=1` (it's for file uploading)
 * cd api and `make clean` and `sudo make install MYSQLDB=1` (It's MySQL sample)
 * cd api and `make clean` and `sudo make install MONGODB=1` (It's MongoDB sample)
 * cd cgi and `make clean` and `sudo make install` (it's for CGI code sample)
