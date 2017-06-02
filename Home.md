@@ -11,3 +11,4 @@
 * [Enable memcached](https://github.com/uplusware/niuhttpd/wiki/Enable-memcached)
 * [Deploy distributed niuhttpd](https://github.com/uplusware/niuhttpd/wiki/Deploy-distributed-niuhttpd)
 * ["Access-denied" in php](https://github.com/uplusware/niuhttpd/wiki/%22Access-denied%22-in-php)
+* [niuhttpd Service Object](https://github.com/uplusware/niuhttpd/wiki/niuhttpd-Service-Object)
