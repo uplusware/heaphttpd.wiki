@@ -1,0 +1,1 @@
+niuhttpd Service Object must be derived from the class `IServiceObj` which is defined in `%{niuhttpd_codebase}/src/serviceobj.h`
