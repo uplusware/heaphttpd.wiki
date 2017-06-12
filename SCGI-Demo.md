@@ -1,1 +1,1 @@
-`sudo python /var/niuhttpd/scgi/main.py`
+`sudo python /var/heaphttpd/scgi/main.py`
