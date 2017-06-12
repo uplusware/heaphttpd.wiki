@@ -5,17 +5,17 @@ Use extension, you can design your application, for example:
 
 # Implementation
 ## ext_request
-`void* ext_request(CHttp* m_session, const char * action);`
+`void* ext_request(CHttp* http_session, const char * name, const char * description， BOOL* skip);`
 
 This function will be called after http request has been recieved.
 
 ## ext_response
-`void* ext_response(CHttp* m_session, const char * action, Htdoc* doc);`
+`void* ext_response(CHttp* http_session, const char * name, const char * description, Htdoc* doc);`
 
 This function will be called before http response will be sent.
 
 ## ext_finish
-`void* ext_finish(CHttp* m_session, const char * action, Htdoc* doc);`
+`void* ext_finish(CHttp* http_session, const char * name, const char * description, Htdoc* doc);`
 
 This function will be called after the whole http trip is finished.
 
