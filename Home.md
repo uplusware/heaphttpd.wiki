@@ -5,7 +5,7 @@
 * [SCGI Demo](https://github.com/uplusware/niuhttpd/wiki/SCGI-Demo)
 * [Fast-CGI Demo](https://github.com/uplusware/niuhttpd/wiki/Fast-CGI-Demo)
 * [To implement your own authentication](https://github.com/uplusware/niuhttpd/wiki/To-implement-your-own-authentication)
-* [Generate CA for niuhttpd](https://github.com/uplusware/niuhttpd/wiki/Generate-CA-for-niuhttpd)
+* [Generate CA for openheap](https://github.com/uplusware/niuhttpd/wiki/Generate-CA-for-openheap)
 * [Extension](https://github.com/uplusware/niuhttpd/wiki/Extension)
 * [HTTP2 Enable](https://github.com/uplusware/niuhttpd/wiki/HTTP2-enable)
 * [Enable memcached](https://github.com/uplusware/niuhttpd/wiki/Enable-memcached)
