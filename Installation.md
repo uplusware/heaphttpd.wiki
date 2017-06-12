@@ -1,14 +1,14 @@
-# install openheap
- * Enter the directory the source code of openheap
+# install Heaphttpd
+ * Enter the directory the source code of heaphttpd
  * Downlload and build OpenSSL
-    * Download openssl from http://openssl.org into the openheap source code tree.
+    * Download openssl from http://openssl.org into the heaphttpd source code tree.
         * eg.: `wget https://www.openssl.org/source/openssl-1.1.0c.tar.gz`
     * Extract it and rename or `ln -s` it to openssl.
     * `cd openssl`
     * `./config`
     * `make`
     * `make test`
- * Build openheap
+ * Build heaphttpd
     * `cd src/`
     * `make`
 * Run `release.sh` to generate the installation files package
