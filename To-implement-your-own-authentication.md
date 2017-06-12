@@ -1,4 +1,4 @@
-Implement your own authentication in src/niuauth.cpp
+Implement your own authentication in src/heapauth.cpp
 
 For example:
 
