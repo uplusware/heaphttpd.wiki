@@ -12,3 +12,4 @@
 * [Deploy distributed openheap](https://github.com/uplusware/openheap/wiki/Deploy-distributed-openheap)
 * ["Access-denied" in php](https://github.com/uplusware/niuhttpd/wiki/%22Access-denied%22-in-php)
 * [Service Object](https://github.com/uplusware/openheap/wiki/Service-Object)
+* [Load balance via HTTP 301 status code](https://github.com/uplusware/openheap/wiki/Load-balance-via-HTTP-301-status-code)
