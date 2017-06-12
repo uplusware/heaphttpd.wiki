@@ -1,20 +1,20 @@
-# install niuhttpd
- * Enter the directory the source code of niuhttpd
+# install openheap
+ * Enter the directory the source code of openheap
  * Downlload and build OpenSSL
-    * Download openssl from http://openssl.org into the niuhttpd source code tree.
+    * Download openssl from http://openssl.org into the openheap source code tree.
         * eg.: `wget https://www.openssl.org/source/openssl-1.1.0c.tar.gz`
     * Extract it and rename or `ln -s` it to openssl.
     * `cd openssl`
     * `./config`
     * `make`
     * `make test`
- * Build niuhttpd
+ * Build openheap
     * `cd src/`
     * `make`
 * Run `release.sh` to generate the installation files package
 * run `sudo intsall.sh` in installation package
-* configure _/etc/niuhttpd/niuhttpd.conf_
-* `sudo /etc/init.d/niuhttpd start`
+* configure _/etc/heaphttpd/heaphttpd.conf_
+* `sudo /etc/init.d/heaphttpd start`
 
 # install demo
 * cd api and `make clean` and `sudo make install` (it's for API code sample)
