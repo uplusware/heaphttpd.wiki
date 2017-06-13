@@ -21,4 +21,5 @@ This function will be called after the whole http trip is finished.
 
 Some resource(heap memory, file descriptor ...) clean work can be done in it.
 
+## Extension Data
 `m_session->SetExtentionData(...)` and `m_session->GetExtentionData()` can be used to store the self-defined user data in extension.
