@@ -11,6 +11,6 @@
 
     `_ORG_="Uplusware"`
 
-    `_ORG_UNIT_="niuhttpd"`
+    `_ORG_UNIT_="heaphttpd"`
 
 * Run `./mkcrt.sh`
