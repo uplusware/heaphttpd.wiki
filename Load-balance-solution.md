@@ -1,0 +1,1 @@
+![Load balance solution](https://raw.githubusercontent.com/uplusware/heaphttpd/master/doc/heaphttpd_loadbalance.png)[Big Picture](https://raw.githubusercontent.com/uplusware/heaphttpd/master/doc/heaphttpd_loadbalance.png)
