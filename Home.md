@@ -13,3 +13,4 @@
 * ["Access-denied" in php](https://github.com/uplusware/heaphttpd/wiki/%22Access-denied%22-in-php)
 * [Service Object](https://github.com/uplusware/heaphttpd/wiki/Service-Object)
 * [Load balance via HTTP 301 status code](https://github.com/uplusware/heaphttpd/wiki/Load-balance-via-HTTP-301-status-code)
+*[Load balance solution](https://github.com/uplusware/heaphttpd/wiki/Load-balance-solution)
