@@ -1,4 +1,4 @@
-# install Heaphttpd
+# Install Heaphttpd
  * Enter the directory the source code of heaphttpd
  * Downlload and build OpenSSL
     * Download openssl from http://openssl.org into the heaphttpd source code tree.
