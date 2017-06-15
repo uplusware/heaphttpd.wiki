@@ -16,7 +16,7 @@
 * configure _/etc/heaphttpd/heaphttpd.conf_
 * `sudo /etc/init.d/heaphttpd start`
 
-# install demo
+# Install demo
 * cd api and `make clean` and `sudo make install` (it's for API code sample)
 * cd api and `make clean` and `sudo make install UPLOADSAMPLE=1` (it's for file uploading)
 * cd api and `make clean` and `sudo make install MYSQLDB=1` (It's MySQL sample)
