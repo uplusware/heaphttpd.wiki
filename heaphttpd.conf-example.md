@@ -6,21 +6,20 @@
 * LocalHostName = localhost
 * HostIP = 
 * InstanceNum = 8
+  * Work processes number
 * InstanceThreadNum = 256
+  * Work threads number in every work peocess
 * InstancePrestart = no
-
 
 ### Instance workload balance scheme: use IP or round           
 #### I(ip) or R(round)                                       
 
 * InstanceBalanceScheme = R
 
-
 ### HTTP                                                        
 
 * HTTPEnable = yes
 * HTTPPort = 5080
-
 
 ### HTTPS                                                       
 
@@ -30,22 +29,18 @@
 * HTTP2Enable = no
 * HTTP2TLSCipher = ECDHE-RSA-AES128-GCM-SHA256:ALL
 
-
 ### Default web page list if only directory in resource path    
 
 * DefaultWebPages = index.html; index.htm; default.html; default.htm; index.php; default.php
 
-
 ### WWW-Authenticate: None, Basic or Digest.                    
-####               Keep it empty for disable WWW-Authenticate
+#### Keep it empty for disable WWW-Authenticate
 
 * WWWAuthenticate = None
-
 
 ### Private path: for temporary files                           
 
 * PrivatePath=/tmp/heaphttpd/private                              
-
 
 ### HEAPHTTPD work path                                          
 #### api path ${WorkPath}/api                                
@@ -56,11 +51,9 @@
 
 * WorkPath=/var/heaphttpd
 
-
 ### Extension List                                              
 
 * ExtensionListFile=/etc/heaphttpd/extension.xml
-
 
 ### CA                                                          
 
@@ -75,12 +68,10 @@
 
 * CheckClientCA = no
 
-
 ### PHP                                                         
 ###    PHPMode: fpm/cgi                                         
 
 * PHPMode = fpm
-
 
 ### FPM                                                         
 ###    FPMSockType: INET UNIX                                   
@@ -123,7 +114,6 @@
 * CGISockFile = /var/run/webpy-fcgi.sock
 * CGIIPAddr = 127.0.0.1
 * CGIPort = 9003
-
 
 ### memcached Setting, need to enable this feature when compile
 
