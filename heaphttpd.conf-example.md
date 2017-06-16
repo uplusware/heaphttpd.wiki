@@ -85,6 +85,7 @@
 
 * PHPCGIPath = /usr/bin/php-cgi
 
+### CGI
 ##### CGIName: MUST be unique                                 
 ##### MUST be the fitst line of every CGI section    
 ##### CGIType: F(fastcgi) or S(scgi)                          
