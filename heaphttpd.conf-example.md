@@ -91,6 +91,8 @@
 ##### CGIType: F(fastcgi) or S(scgi)                          
 ##### CGISockType: INET UNIX                                      
 
+***
+
 * CGIName = webpy
 * CGIType = F
 * CGIPgm = /var/heaphttpd/webpy/main.py
@@ -99,6 +101,8 @@
 * CGIIPAddr = 127.0.0.1
 * CGIPort = 9001
 
+***
+
 * CGIName = scgi
 * CGIType = S
 * CGIPgm = /var/heaphttpd/scgi/main.py
@@ -106,6 +110,8 @@
 * CGISockFile = /var/run/webpy-scgi.sock
 * CGIIPAddr = 127.0.0.1
 * CGIPort = 9002
+
+***
 
 * CGIName = fcgi
 * CGIType = F
