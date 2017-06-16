@@ -123,6 +123,6 @@
 * CGIIPAddr = 127.0.0.1
 * CGIPort = 9003
 
-### memcached Setting, need to enable this feature when compile
+### memcached(need to enable this feature when compile)
 
 * MEMCACHEDList= 127.0.0.1:11211
