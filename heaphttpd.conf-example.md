@@ -70,7 +70,9 @@
 * CAClientCrt = /var/heaphttpd/cert/client.crt
 * CAClientKey = /var/heaphttpd/cert/client.key
 * CAPassword = KR9axMmsokE=
-  ** ! Please use 'heaptool --encode' to encrypt the password
+  
+  * ! Please use 'heaptool --encode' to encrypt the password
+
 * CheckClientCA = no
 
 
