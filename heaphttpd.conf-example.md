@@ -42,14 +42,14 @@
 
 * PrivatePath=/tmp/heaphttpd/private                              
 
-### HEAPHTTPD work path                                          
-#### api path ${WorkPath}/api                                
-#### cgi path ${WorkPath}/cgi-bin                            
-#### cgi path ${WorkPath}/cgi-bin                            
-#### websocket path ${WorkPath}/ws                           
-#### extention path ${WorkPath}/ext                          
+### HEAPHTTPD work path                                                                    
 
 * WorkPath=/var/heaphttpd
+  * api path ${WorkPath}/api                                
+  * cgi path ${WorkPath}/cgi-bin                            
+  * cgi path ${WorkPath}/cgi-bin                            
+  * websocket path ${WorkPath}/ws                           
+  * extention path ${WorkPath}/ext
 
 ### Extension List                                              
 
