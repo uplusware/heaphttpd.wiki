@@ -12,7 +12,7 @@
 * InstancePrestart = no
 
 ### Instance workload balance scheme: use IP or round           
-#### I(ip) or R(round)                                       
+#### Balance the session load by I(ip) or R(round)                                       
 
 * InstanceBalanceScheme = R
 
