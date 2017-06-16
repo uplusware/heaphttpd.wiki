@@ -24,4 +24,4 @@
 * cd cgi and `make clean` and `sudo make install` (it's for CGI code sample)
 * cd ws and `make clean` and `sudo make install` (it's for WebSocket code sample)
 * cd webpy and `sudo make install` (it's for web.py, need to install Spawn-fcgi)
-* cd ext and `make clean` and `sudo make install` (it's for Web Server Extension)
+* cd ext and `make clean` and `sudo make install` (it's for heaphttpd extension)
