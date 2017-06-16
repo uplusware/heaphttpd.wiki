@@ -68,21 +68,20 @@
 
 * CheckClientCA = no
 
-### PHP                                                         
-###    PHPMode: fpm/cgi                                         
+### PHP                                                                                               
 
 * PHPMode = fpm
+  * fpm or cgi
 
 ### FPM                                                         
-###    FPMSockType: INET UNIX                                   
 
 * FPMSockType = UNIX
+  * INET or UNIX
 * FPMSockFile = /run/php/php7.0-fpm.sock
 * FPMIPAddr = 127.0.0.1
 * FPMPort = 9000
 
-### PHP CGI                                                     
-###    PHPPath: php-cgi path                                                        
+### PHP CGI                                                                                                   
 
 * PHPCGIPath = /usr/bin/php-cgi
 
