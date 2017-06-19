@@ -73,7 +73,7 @@
 * PHPMode = fpm
   * fpm or cgi
 
-### PHP-FPM                                                         
+#### PHP-FPM                                                         
 
 * FPMSockType = UNIX
   * INET or UNIX
@@ -81,7 +81,7 @@
 * FPMIPAddr = 127.0.0.1
 * FPMPort = 9000
 
-### PHP-CGI                                                                                                   
+#### PHP-CGI                                                                                                   
 
 * PHPCGIPath = /usr/bin/php-cgi
 
