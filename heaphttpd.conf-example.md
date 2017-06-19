@@ -6,9 +6,9 @@
 * LocalHostName = localhost
 * HostIP = 
 * InstanceNum = 8
-  * Work processes number
+  * The nunmber pf work processes.
 * InstanceThreadNum = 256
-  * Work threads number in every work peocess
+  * The number of work threads in every work peocess
 * InstancePrestart = no
 
 ### Instance workload balance scheme: use IP or round           
