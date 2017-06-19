@@ -13,7 +13,8 @@
     * `make`
 * Run `release.sh` to generate the installation files package
 * run `sudo intsall.sh` in installation package
-* configure _/etc/heaphttpd/heaphttpd.conf_. Please refer to the [example](https://github.com/uplusware/heaphttpd/wiki/heaphttpd.conf-example)and [Load balance solution](https://github.com/uplusware/heaphttpd/wiki/Load-balance-solution)
+* configure _/etc/heaphttpd/heaphttpd.conf_. Please refer to the [example](https://github.com/uplusware/heaphttpd/wiki/heaphttpd.conf-example)
+* [Load balance solution](https://github.com/uplusware/heaphttpd/wiki/Load-balance-solution)
 * `sudo /etc/init.d/heaphttpd start`
 
 # Install demo
