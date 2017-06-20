@@ -22,8 +22,8 @@ This function will be called after the whole http trip is finished.
 Some resource(heap memory, file descriptor ...) clean work can be done in it.
 
 ## Extension Data
-`void  CHttp::SetExtentionData(void* extdata)`
+`void  CHttp::SetExtentionData(const char* name, void* extdata)`
 
-`void* CHttp::GetExtentionData()` 
+`void* CHttp::GetExtentionData(const char* name)` 
 
 Used to store the self-defined user data in extension.
