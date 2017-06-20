@@ -22,7 +22,7 @@ This function will be called after the whole http trip is finished.
 Some resource(heap memory, file descriptor ...) clean work can be done in it.
 
 ## Extension Data
-`void CHttp::SetExtentionData(void* extdata)`
+`void  CHttp::SetExtentionData(void* extdata)`
 
 `void* CHttp::GetExtentionData()` 
 
