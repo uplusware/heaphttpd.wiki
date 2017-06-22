@@ -13,5 +13,5 @@
 * [Deploy distributed heaphttpd](https://github.com/uplusware/heaphttpd/wiki/Deploy-distributed-heaphttpd)
 * ["Access-denied" in php](https://github.com/uplusware/heaphttpd/wiki/%22Access-denied%22-in-php)
 * [Service Object](https://github.com/uplusware/heaphttpd/wiki/Service-Object)
-* [Load balance via HTTP 301 status code](https://github.com/uplusware/heaphttpd/wiki/Load-balance-via-HTTP-301-status-code)
+* [Load balancer extension](https://github.com/uplusware/heaphttpd/wiki/Load-balancer-extension)
 * [Load balance solution](https://github.com/uplusware/heaphttpd/wiki/Load-balance-solution)
