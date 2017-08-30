@@ -66,7 +66,8 @@
   
   * ! Please use 'heaptool --encode' to encrypt the password
 
-* CheckClientCA = no
+* CACheckClient = no
+  * Verify the client certification for HTTPS connection.
 
 ### PHP                                                                                               
 
