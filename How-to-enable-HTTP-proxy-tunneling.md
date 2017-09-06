@@ -1,0 +1,1 @@
+set "HTTPTunnelingEnable" to "yes" in /etc/heaphttpd/heaphttpd.conf
