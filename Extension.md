@@ -34,3 +34,14 @@ void* ext_finish(CHttp* http_session,
 This function will be called after the whole http trip is finished.
 
 Some resource(heap memory, file descriptor ...) clean work can be done in it.
+
+## ext_tunneling
+
+~~~
+void* ext_finish(CHttp* http_session,
+    const char * name, const char * description,
+    const char * parameters,
+    const char* address, unsigned short port);
+~~~
+
+This function will be called before each http tunneling is created.
