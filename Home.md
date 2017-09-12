@@ -10,7 +10,7 @@
 * [Extension](https://github.com/uplusware/heaphttpd/wiki/Extension)
 * [HTTP2 Enable](https://github.com/uplusware/heaphttpd/wiki/HTTP2-enable)
 * [Enable memcached](https://github.com/uplusware/heaphttpd/wiki/Enable-memcached)
-* [Deploy distributed heaphttpd](https://github.com/uplusware/heaphttpd/wiki/Deploy-distributed-heaphttpd)
+* [Deploy heaphttpd clustering](https://github.com/uplusware/heaphttpd/wiki/Deploy-clustering-heaphttpd)
 * ["Access-denied" in php](https://github.com/uplusware/heaphttpd/wiki/%22Access-denied%22-in-php)
 * [Service Object](https://github.com/uplusware/heaphttpd/wiki/Service-Object)
 * [Load balance solution](https://github.com/uplusware/heaphttpd/wiki/Load-balance-solution)
