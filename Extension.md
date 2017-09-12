@@ -41,7 +41,8 @@ Some resource(heap memory, file descriptor ...) clean work can be done in it.
 void* ext_tunneling(CHttp* http_session,
     const char * name, const char * description,
     const char * parameters,
-    const char* to_address, unsigned short port, http_ext_tunneling_continuing* is_continuing);
+    const char* to_address, unsigned short port,
+    http_ext_tunneling_continuing* is_continuing);
 ~~~
 
 This function will be called before each http tunneling is created.
