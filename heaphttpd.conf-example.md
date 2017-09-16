@@ -29,6 +29,11 @@
 * HTTP2Enable = no
 * HTTP2TLSCipher = ECDHE-RSA-AES128-GCM-SHA256:ALL
 
+### Tunneling/Proxy
+
+* HTTPTunnelingEnable = no
+* HTTPTunnelingCacheEnable = no
+
 ### Default web page list if only directory in resource path    
 
 * DefaultWebPages = index.html; index.htm; default.html; default.htm; index.php; default.php
