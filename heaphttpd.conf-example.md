@@ -34,6 +34,15 @@
 * HTTPTunnelingEnable = no
 * HTTPTunnelingCacheEnable = no
 
+### Cache in local memory 
+* Total Cache size unit is Mega byte, For example, 64 is 64M byte
+  * TotalLocalFileCacheSize = 64
+  * TotalTunnelingCacheSize = 64
+
+* Single Cache size unit is Kilo byte, For example, 512 is 512k byte
+  * SingleLocalFileCacheSize = 512
+  * SingleTunnelingCacheSize = 512
+
 ### Default web page list if only directory in resource path    
 
 * DefaultWebPages = index.html; index.htm; default.html; default.htm; index.php; default.php
