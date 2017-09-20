@@ -1,4 +1,4 @@
-#  heaphttpd web server configutation                          
+#  heaphttpd web server configuration                          
 
 ### Global                                                      
 
