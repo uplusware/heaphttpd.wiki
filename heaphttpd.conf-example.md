@@ -1,5 +1,3 @@
-#  heaphttpd web server configuration                          
-
 ### Global                                                      
 
 * CloseStderr = yes
