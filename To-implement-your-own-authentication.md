@@ -2,7 +2,7 @@ Implement your own authentication in src/heapauth.cpp
 
 For example:
 
-    bool heaphttpd_usrdef_get_password(const char* username, string& password)
+    bool heaphttpd_usrdef_get_password(CHttp* psession, const char* username, string& password)
     {
         if(strcasecmp(username, "admin") == 0)
         {
