@@ -1,0 +1,1 @@
+Edit `/etc/heaphttpd/users.xml` to add/remove/edit authentication IDs.
