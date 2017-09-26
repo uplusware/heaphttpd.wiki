@@ -45,10 +45,15 @@
 
 * DefaultWebPages = index.html; index.htm; default.html; default.htm; index.php; default.php
 
-### WWW-Authenticate: None, Basic or Digest.                    
-#### Keep it empty for disable WWW-Authenticate
+### WWW/Proxy-Authenticate: None, Basic or Digest.                    
+#### Keep it empty to disable WWW/Proxy-Authenticate
 
 * WWWAuthenticate = None
+* ProxyAuthenticate = None
+
+### User List XML File
+
+* UserListFile=/etc/heaphttpd/users.xml
 
 ### Private path: for temporary files                           
 
