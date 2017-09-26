@@ -51,6 +51,10 @@
 * WWWAuthenticate = None
 * ProxyAuthenticate = None
 
+### Integrate Local System's users
+* IntegrateLocalUsers = no
+  *  Only support Basic authentication method
+
 ### User List XML File
 
 * UserListFile=/etc/heaphttpd/users.xml
