@@ -16,3 +16,4 @@
 * [Load balance solution](https://github.com/uplusware/heaphttpd/wiki/Load-balance-solution)
 * [How to enable HTTP proxy/tunneling](https://github.com/uplusware/heaphttpd/wiki/How-to-enable-HTTP-proxy-tunneling)
 * [Add or maintain authentication IDs](https://github.com/uplusware/heaphttpd/wiki/Add-or-maintain-authentication-IDs)
+* [Integrate local system's users](https://github.com/uplusware/heaphttpd/wiki/Integrate-local-system's-users)
