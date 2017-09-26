@@ -1,0 +1,1 @@
+Edit `/etc/heaphttpd/heaphttpd.conf`, and set `IntegrateLocalUsers` to `yes`
