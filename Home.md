@@ -1,6 +1,6 @@
 * [Installation](https://github.com/uplusware/heaphttpd/wiki/Installation)
 * [heaphttpd.conf example](https://github.com/uplusware/heaphttpd/wiki/heaphttpd.conf-example)
-* [DEMO page](https://github.com/uplusware/heaphttpd/wiki/DEMO-page)
+* [DEMO page screenshot](https://github.com/uplusware/heaphttpd/wiki/DEMO-page-screenshot)
 * [Code Sample of 2ndary Development](https://github.com/uplusware/heaphttpd/wiki/Code-Sample-of-2ndary-Development)
 * [How to deploy MongoDB client development environment](https://github.com/uplusware/heaphttpd/wiki/How-to-deploy-MongoDB-client-development-environment)
 * [Start and Stop Spawn-fcgi with webpy in heaphttpd](https://github.com/uplusware/heaphttpd/wiki/Start-and-Stop-spawn-fcgi-with-webpy-in-heaphttpd)
