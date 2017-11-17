@@ -1,7 +1,9 @@
 set "**HTTPReverseProxyEnable**" to "**yes**" in `/etc/heaphttpd/heaphttpd.conf` and restart the service.
 
-1. Design delivery policy in reverse/httpreverse.cpp via C/C++.
+1. Enter into `reverse/` directory.
 
-2. `sudo make install`
+2. Design delivery policy in reverse/httpreverse.cpp via C/C++
 
-3. `sudo /etc/init.d/heaphttpd reverse`
+3. `sudo make install`
+
+4. `sudo /etc/init.d/heaphttpd reverse`
