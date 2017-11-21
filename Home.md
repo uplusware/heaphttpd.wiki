@@ -19,3 +19,4 @@
 * [Add or maintain authentication IDs](https://github.com/uplusware/heaphttpd/wiki/Add-or-maintain-authentication-IDs)
 * [Integrate local system's users](https://github.com/uplusware/heaphttpd/wiki/Integrate-local-system's-users)
 * [How to enable HTTP reverse proxy](https://github.com/uplusware/heaphttpd/wiki/How-to-enable-HTTP-reverse-proxy)
+* [How to enable HTTP HA proxy](https://github.com/uplusware/heaphttpd/wiki/How-to-enable-HTTP-HA-proxy)
