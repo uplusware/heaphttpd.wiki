@@ -20,4 +20,4 @@
 * [Integrate local system's users](https://github.com/uplusware/heaphttpd/wiki/Integrate-local-system's-users)
 * [How to enable HTTP reverse proxy](https://github.com/uplusware/heaphttpd/wiki/How-to-enable-HTTP-reverse-proxy)
 * [How to enable HTTP HA proxy](https://github.com/uplusware/heaphttpd/wiki/How-to-enable-HTTP-HA-proxy)
-* [Enable Asynchronization IO mode](https://github.com/uplusware/heaphttpd/wiki/Enable-Asynchronization-IO-mode)
+* [Enable Asynchronous IO Mode](https://github.com/uplusware/heaphttpd/wiki/Enable-Asynchronous-IO-Mode)
