@@ -6,4 +6,4 @@ ThreadIncreaseStep = 1
 
 make ASYNC=1 to compile the source code
 
-NOTE:Only support proxy and reserve proxy feature.
+**NOTE: Only support proxy and reserve proxy feature.**
