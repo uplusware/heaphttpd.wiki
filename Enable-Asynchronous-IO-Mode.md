@@ -6,4 +6,4 @@ ThreadIncreaseStep = 1
 
 make ASYNC=1 to compile the source code
 
-**NOTE: Only support asynchronous IO mode in proxy and reserve proxy feature.**
+**NOTE: Only fully support asynchronous IO mode in proxy and reserve proxy feature.**
