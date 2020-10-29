@@ -14,7 +14,6 @@
 * [Deploy heaphttpd clustering](https://github.com/uplusware/heaphttpd/wiki/Deploy-heaphttpd-clustering)
 * ["Access-denied" in php](https://github.com/uplusware/heaphttpd/wiki/%22Access-denied%22-in-php)
 * [Service Object](https://github.com/uplusware/heaphttpd/wiki/Service-Object)
-* [CDN and Load balance solution](https://github.com/uplusware/heaphttpd/wiki/CDN-and-Load-balance-solution)
 * [How to enable HTTP proxy/tunneling](https://github.com/uplusware/heaphttpd/wiki/How-to-enable-HTTP-proxy-tunneling)
 * [Add or maintain authentication IDs](https://github.com/uplusware/heaphttpd/wiki/Add-or-maintain-authentication-IDs)
 * [Integrate local system's users](https://github.com/uplusware/heaphttpd/wiki/Integrate-local-system's-users)
