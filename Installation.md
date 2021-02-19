@@ -9,6 +9,7 @@
     * `make`
     * `make test`
         * Maybe need to run `yum install perl-Test-Harness.noarch` and `yum install perl-Test-Simple` firstly in CentOS8
+    * `make install`
  * Build heaphttpd
     * `cd src/`
     * `make`
