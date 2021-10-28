@@ -1,1 +1,1 @@
-![DEMO page](http://uplusware.org/screenshot/heaphttpd.png)
+![DEMO page](http://uplusware.net/screenshot/heaphttpd.png)
