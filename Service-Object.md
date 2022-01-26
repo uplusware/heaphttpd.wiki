@@ -4,7 +4,7 @@ The new Service Object class must be derived from the class `IServiceObj` define
 
 ```
 class IServiceObj {
-public:`
+public:
     IServiceObj() { };
     void Destroy() { delete this; };
 protected:
